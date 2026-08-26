@@ -1,0 +1,31 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Case {
+  id                 String   @id @default(cuid())
+  caseId             String   @unique
+  title              String
+  inputText          String
+  riskScore          Int
+  riskLevel          String
+  status             String   @default("open")
+  typology           String
+  language           String   @default("en")
+  matchedIndicators  Json
+  graph              Json?
+  acoustic           Json?
+  explanation        String?
+  remediation        Json
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  @@index([riskLevel])
+  @@index([status])
+  @@index([createdAt])
+}
