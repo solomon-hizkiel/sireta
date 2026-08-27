@@ -1,0 +1,15 @@
+{
+  "name": "@sireta/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./verify": "./src/verify-engine.ts",
+    "./analyze": "./src/analyze.ts"
+  },
+  "dependencies": {
+    "@sireta/ai": "*",
+    "@sireta/database": "*"
+  }
+}

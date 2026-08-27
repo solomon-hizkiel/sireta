@@ -1,0 +1,21 @@
+{
+  "name": "@sireta/ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types.ts",
+    "./ids": "./src/ids.ts",
+    "./acoustic": "./src/acoustic.ts",
+    "./samples": "./src/samples.ts",
+    "./groq": "./src/groq.ts",
+    "./scoring-engine": "./src/scoring-engine.ts",
+    "./aml-guardrail": "./src/aml-guardrail.ts",
+    "./p2p-parser": "./src/p2p-parser.ts",
+    "./templates": "./src/templates.ts"
+  },
+  "dependencies": {
+    "groq-sdk": "^1.6.0"
+  }
+}
