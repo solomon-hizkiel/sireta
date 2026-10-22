@@ -1,0 +1,16 @@
+{
+  "name": "sireta",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["frontend", "backend", "database", "ai"],
+  "scripts": {
+    "dev": "npm run dev -w frontend",
+    "build": "npm run build -w frontend",
+    "start": "npm run start -w frontend",
+    "lint": "npm run lint -w frontend",
+    "typecheck": "npm run typecheck -w frontend",
+    "postinstall": "npm run db:generate -w database",
+    "db:generate": "npm run db:generate -w database",
+    "db:migrate": "npm run db:migrate -w database"
+  }
+}
